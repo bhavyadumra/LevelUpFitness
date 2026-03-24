@@ -1,0 +1,159 @@
+Build a fully responsive, modern website for a gamified fitness platform inspired by Solo Leveling.
+
+Concept: The user becomes a “Shadow Monarch” who levels up by completing real-life fitness, nutrition, and self-improvement missions. Each workout or goal completion increases stats (like STR, AGI, VIT), unlocks badges, skills, and transformations — all visually represented through RPG-style progress cards and interactive dashboards.
+
+Core Objectives:
+
+Immersive RPG Theme: Blend the dark, epic tone of Solo Leveling with clean, futuristic UI — black and purple gradients, glowing borders, animated shadows, and smooth particle effects.
+
+Dynamic Dashboard:
+
+Show player stats (Strength, Agility, Intelligence, Endurance, Stamina, Level, XP bar).
+
+Include daily missions, weekly boss fights, nutrition logs, and progress graphs.
+
+Add animated level-up effects when stats increase.
+
+Gamification Elements:
+
+XP and leveling system for workouts and reading habits.
+
+Unlockable abilities and gear (visual icons).
+
+Achievement badges and title progression (“Apprentice,” “Hunter,” “Shadow Monarch,” etc.).
+
+Character Customization:
+
+Each player can customize their avatar (animated silhouette or 3D model).
+
+As levels increase, new aura colors, cloaks, and weapons unlock.
+
+Visual Design Style:
+
+Aesthetic similar to anime UI panels — think glowing text, clean sans-serif fonts, and energy aura effects.
+
+Responsive dark mode by default.
+
+Minimal clutter; focus on immersive storytelling meets productivity tracking.
+
+Core Pages:
+
+Home: “Welcome, Shadow Monarch.” → cinematic intro animation.
+
+Dashboard: Stats, XP bar, mission tracker, character panel.
+
+Missions: Daily, weekly, and bonus missions with progress bars.
+
+Nutrition Log: Simple, visual, and easy to update.
+
+Lore & Story: Explains the Shadow Monarch journey in a dramatic, narrative tone.
+
+Leaderboard (optional): Display global or local rankings for motivation.
+
+Animations & Microinteractions:
+
+XP bar fills with glow when a mission is completed.
+
+Character silhouette pulses with energy at level-up.
+
+Buttons glow or shift color when hovered.
+
+Optional Integrations:
+
+Google Fit or Apple Health API integration for real activity data.
+
+Database for saving user progress (Firebase or Supabase).
+
+Tone: Epic, motivational, cinematic, and immersive — should feel like the user is inside a Solo Leveling RPG world, but in real life.
+
+Goal: To make fitness, discipline, and daily routines feel like a thrilling game of personal evolution.
+
+Build a full-stack web app that turns real-life fitness and discipline tasks into a Solo Leveling–style RPG system.
+
+Tech Stack (preferred):
+
+Frontend: React (Next.js or Vite) + TailwindCSS + Framer Motion
+
+Backend: Node.js (Express.js or NestJS)
+
+Database: SQLite
+
+Auth: Email + Google login
+
+Core Features:
+
+Authentication:
+
+Register/Login with username, email, password
+
+Store unique player ID
+
+Player Dashboard:
+
+Display Level, XP, Stats (STR, AGI, END, INT, STA)
+
+Daily Missions, Weekly Boss Challenges, Bonus Reading Missions
+
+XP bar animation and level-up logic
+
+Mission System:
+
+Missions stored in DB with title, description, XP value, completion status
+
+User marks as complete → triggers XP gain
+
+Auto-refresh daily & weekly missions
+
+Stat & XP Logic:
+
+XP threshold = Level × 100
+
+On level-up: XP resets, Level++, random stat boost distribution
+
+Example:
+
+const xpNeeded = level * 100;
+if (user.xp >= xpNeeded) {
+  user.level++;
+  user.xp -= xpNeeded;
+  user.stats.STR += getRandomBoost();
+}
+
+
+Character Customization:
+
+Store character appearance (aura color, cloak, weapon)
+
+Unlocks at specific levels or achievements
+
+Nutrition Tracker:
+
+Log meals, water intake, and calories
+
+Display daily summary chart
+
+Leaderboard:
+
+Rank players by Level → XP → Completion Rate
+
+Lore Page:
+
+Fetch story content dynamically from DB or markdown
+
+UI Elements:
+
+XP bar with glowing fill animation
+
+Stat cards with animated values
+
+“Quest Complete” popup on mission completion
+
+Extra:
+
+Include dark theme toggle (default: ON)
+
+Animate page transitions with Framer Motion
+
+Use modular file structure (components/, utils/, hooks/, api/)
+
+Goal: A functional, scalable web app that fuses RPG mechanics and fitness tracking seamlessly — where every rep, meal, or goal completion feels like gaining XP in a fantasy world.
